@@ -1,0 +1,25 @@
+# Image Sorter AI — public website
+
+Standalone GitHub Pages marketing site for Image Sorter AI for Mac, modeled on the Liquid Record public website. This repository contains only public website content and selected product screenshots, not the app source.
+
+Live site: https://h3pdesign.github.io/Image-Sorter-AI-Public/
+
+## Hosting
+
+GitHub Pages serves the `main` branch root. `.nojekyll` enables direct static serving. There are no JavaScript dependencies, trackers, cookies, external fonts, or third-party embeds.
+
+## Preview
+
+Run `python3 -m http.server 8080` in this folder, then open http://localhost:8080.
+
+## App Store release
+
+Image Sorter AI is available on the Mac App Store: https://apps.apple.com/app/id6832581913
+
+The app is free to download and sorts 50 images for free, with an optional one-time Image Sorter Pro in-app purchase (€9.99 in Germany) and an optional €5.99 Support Development tip (verified against the App Store listing on December 3, 2026). Local prices may vary. Keep pricing, feature restrictions, and legal links accurate when updating the site.
+
+Screenshots are framed App Store screenshots made from sample images.
+
+## Rights
+
+Copyright © 2026 h3p. App branding, screenshots, and website content are reserved to their owner. Public availability does not grant a license to redistribute the app or its assets.
