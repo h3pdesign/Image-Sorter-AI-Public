@@ -19,3 +19,5 @@
 .mac .gallery img{aspect-ratio:16/10;object-fit:cover;max-width:100%;border-radius:16px}
 .mac .gallery .gallery-wide{grid-column:1/-1}
 @media(max-width:620px){.mac .gallery{grid-template-columns:1fr}.mac .gallery img{max-width:100%}}
+.coffee{background:#ffdd00;border-color:#ffdd00;color:#101c20;gap:10px}.coffee:hover{background:#ffe84d}
+.access-details .actions{margin-top:22px}
